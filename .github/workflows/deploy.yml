@@ -36,6 +36,6 @@ jobs:
       - name: Deploy to Azure Web App
         uses: azure/webapps-deploy@v3
         with:
-          app-name: "<unique-app-name>"
+          app-name: "shashank-python-app-10"
           package: app.zip
 
